@@ -46,7 +46,7 @@ specify preset resolve speckit.specify      # must show core/lean content THEN o
 specify preset remove typo3
 
 # THEN the path a consumer actually uses
-specify preset add --from https://github.com/netresearch/spec-kit-typo3/archive/refs/heads/main.tar.gz --priority 5
+specify preset add --from https://github.com/lufox-digital/spec-kit-typo3/archive/refs/heads/main.tar.gz --priority 5
 ```
 
 The `--from` run is not redundant. `--dev` copies a directory and never builds an archive, so it passed cleanly while `--from` failed on the symlinks — the defect existed only on the path every consumer takes.

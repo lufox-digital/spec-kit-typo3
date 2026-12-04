@@ -7,7 +7,7 @@ It **appends** to whichever prompt is active rather than replacing it, so it sta
 ## Install
 
 ```bash
-specify preset add --from https://github.com/netresearch/spec-kit-typo3/archive/refs/heads/main.tar.gz --priority 5
+specify preset add --from https://github.com/lufox-digital/spec-kit-typo3/archive/refs/heads/main.tar.gz --priority 5
 ```
 
 No release is tagged yet, so the command above installs from `main`. Once `v0.1.0` exists, use the tag instead — `…/archive/refs/tags/v0.1.0.tar.gz` — because installing from a branch means a consumer's next install can differ from the last one without anything saying so.
@@ -51,4 +51,4 @@ See the individual license files for full terms.
 
 ## Support
 
-- Issues: [github.com/netresearch/spec-kit-typo3/issues](https://github.com/netresearch/spec-kit-typo3/issues)
+- Issues: [github.com/lufox-digital/spec-kit-typo3/issues](https://github.com/lufox-digital/spec-kit-typo3/issues)
