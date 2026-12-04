@@ -5,8 +5,8 @@ preset:
   name: "TYPO3 Extension Workflow"
   version: "0.1.0"
   description: "Adds TYPO3 extension obligations — version matrix, public API, ADRs, test suites, docs — to the Spec Kit workflow"
-  author: "Netresearch DTT GmbH"
-  repository: "https://github.com/netresearch/spec-kit-typo3"
+  author: "Lufox Digital GmbH"
+  repository: "https://github.com/lufox-digital/spec-kit-typo3"
   license: "MIT"
 
 requires:
