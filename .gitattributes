@@ -1,17 +1,17 @@
-# The CLAUDE.md / GEMINI.md aliases are symlinks to AGENTS.md, and Spec Kit's
-# installer refuses an archive containing one:
+# The GEMINI.md alias is a symlink to AGENTS.md, and Spec Kit's installer
+# refuses an archive containing one:
 #
 #   Validation Error: Unsafe symlink in tar.gz archive: spec-kit-typo3-main/CLAUDE.md
 #
-# `safe_extract_archive` rejects symlinks outright, so with them in the tarball
-# the documented `specify preset add --from …` install fails before anything is
-# read. Keeping them out of the archive keeps both properties: an agent that
-# opens CLAUDE.md in a clone still finds the rules, and the distributed archive
-# is symlink-free.
+# (measured 2026-08-17 with the former CLAUDE.md symlink). `safe_extract_archive`
+# rejects symlinks outright, so with one in the tarball the documented
+# `specify preset add --from …` install fails before anything is read. Keeping
+# it out of the archive keeps both properties: an agent that opens GEMINI.md in
+# a clone with symlink support still finds the rules (without it, the file holds
+# only the text "AGENTS.md"; read AGENTS.md), and the distributed archive is
+# symlink-free.
 #
-# Do not remove these two lines to "clean up" — measured 2026-08-17, the install
-# breaks immediately.
-/CLAUDE.md export-ignore
+# Do not remove this line to "clean up" — the install breaks immediately.
 /GEMINI.md export-ignore
 
 # Not part of the preset a consumer installs. CHANGELOG.md stays in — the
