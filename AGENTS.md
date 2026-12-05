@@ -27,13 +27,13 @@ The repository root **is** the preset root. That is not a style choice: `install
 
 ## No symlinks in the archive
 
-`CLAUDE.md` and `GEMINI.md` are symlinks to `AGENTS.md`, and Spec Kit's `safe_extract_archive` refuses an archive that contains one:
+`GEMINI.md` is a symlink to `AGENTS.md`, and Spec Kit's `safe_extract_archive` refuses an archive that contains one (measured with the former `CLAUDE.md` symlink):
 
 ```text
 Validation Error: Unsafe symlink in tar.gz archive: spec-kit-typo3-main/CLAUDE.md
 ```
 
-`.gitattributes` therefore marks both `export-ignore`, which keeps them in a clone and out of the tarball. Removing those two lines breaks the documented install immediately — measured 2026-08-17, not predicted. Anything else added to this repository as a symlink needs the same treatment.
+`.gitattributes` therefore marks it `export-ignore`, which keeps it in a clone and out of the tarball. Removing that line breaks the documented install immediately — measured 2026-08-17, not predicted. Anything else added to this repository as a symlink needs the same treatment.
 
 ## Testing a change
 
